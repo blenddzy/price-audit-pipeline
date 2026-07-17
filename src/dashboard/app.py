@@ -97,7 +97,7 @@ with tabs[0]:
                 names=list(findings.keys()),
                 values=list(findings.values()),
                 title="Anomalías por tipo",
-                color_discrete_sequence=px.colors.qualifier.Set3,
+                color_discrete_sequence=px.colors.qualitative.Set3,
             )
             st.plotly_chart(fig, use_container_width=True)
 
